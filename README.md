@@ -2,6 +2,12 @@
 
 A Home Assistant dashboard card showing the financial benefit of Predbat's optimisation separately from the overall value of your solar and battery system.
 
+## Screenshots
+
+![Predbat Savings Card overview](images/card.webp)
+
+![Savings history chart](images/history.webp)
+
 ## Features
 
 - Total Predbat savings, average daily savings and the date tracking began.
