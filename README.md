@@ -78,3 +78,9 @@ Full period totals require both matching cumulative snapshots and the same track
 Report reproducible issues via GitHub Issues, including your Home Assistant and Predbat versions, relevant entity states and a screenshot (redact personal information).
 
 MIT License. Independent community dashboard card, not an official Predbat integration.
+
+## Support development
+
+If you find this card useful and would like to support future development, you are welcome to buy me a coffee. All contributions are entirely optional and the card will always remain free.
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/peterbuch4)
