@@ -21,12 +21,16 @@ Companion card: [Predbat Visual Timeline Card](https://github.com/peterbuch4/pre
 
 ## Installation
 
-### Marketplace / HACS custom repository
+### Marketplace (formerly HACS) — recommended
 
-1. Open Settings → Marketplace (or HACS on older compatible installations).
-2. Add this repository as a Dashboard custom repository: `https://github.com/peterbuch4/predbat-savings-card`.
-3. Install Predbat Savings Card and refresh Home Assistant.
+1. Open **Settings → Marketplace** in Home Assistant (HACS on older installations).
+2. Search for **Predbat Savings Card** and download it.
+3. Refresh Home Assistant.
 4. Add the card using the visual card picker, or use the configuration below.
+
+No custom repository is required: the card is included in the default Marketplace catalogue.
+
+If the card does not appear yet, allow time for the Marketplace catalogue to refresh, or add `https://github.com/peterbuch4/predbat-savings-card` under **Custom repositories** as a Dashboard repository.
 
 ### Manual installation
 
